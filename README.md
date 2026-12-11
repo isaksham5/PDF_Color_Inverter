@@ -54,3 +54,5 @@ All files are saved in your `Downloads` folder:
 
 - The `keyboard` library reads key presses globally; if prompts don't respond, try running the terminal as administrator.
 - Very large PDFs may take a while to process, since every page is converted to an image.
+
+just like that
